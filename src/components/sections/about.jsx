@@ -76,10 +76,7 @@ const About = () => {
                     duration={1000}
                     className="theme-btn"
                   >
-                    Download CV{" "}
-                    <i>
-                      <RiDownloadLine size={16} />
-                    </i>
+                    Explore My Works
                   </Link>
                 </div>
               </SlideUp>
