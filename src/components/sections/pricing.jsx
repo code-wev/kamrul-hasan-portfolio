@@ -58,7 +58,7 @@ const Card = ({ info, offers, plan_name, price, id }) => {
                 </li>
               ))}
             </ul>
-            <a href="#" className="theme-btn">
+            <a href="https://www.fiverr.com/code_wev" target="_blank" className="theme-btn">
               Order Now{" "}
               <i>
                 <RiShoppingBasketLine size={16} />

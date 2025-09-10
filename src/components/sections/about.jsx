@@ -67,7 +67,7 @@ const About = () => {
               <SlideUp>
                 <h2>
                   Hello, I’m Kamrul Hasan, <span>MERN Stack Developer</span> and
-                  UX / UI Designer Based in California.
+                  UX / UI Designer Based in Bangladesh.
                 </h2>
                 <div className="hero-btns">
                   <Link
@@ -86,37 +86,37 @@ const About = () => {
                     <i>
                       <RiArrowRightUpLine size={18} />
                     </i>{" "}
-                    Logo Design
+                    Web Development
                   </li>
                   <li>
                     <i>
                       <RiArrowRightUpLine size={18} />
                     </i>{" "}
-                    Social Marketing
+                    Frontend Development
                   </li>
                   <li>
                     <i>
                       <RiArrowRightUpLine size={18} />
                     </i>{" "}
-                    Branding Identity
+                    Figma Design
                   </li>
                   <li>
                     <i>
                       <RiArrowRightUpLine size={18} />
                     </i>{" "}
-                    Digital Marketing
+                    Backend Services
                   </li>
                   <li>
                     <i>
                       <RiArrowRightUpLine size={18} />
                     </i>{" "}
-                    Web Design
+                    Api Integration
                   </li>
                   <li>
                     <i>
                       <RiArrowRightUpLine size={18} />
                     </i>{" "}
-                    Product Design
+                    App Development
                   </li>
                 </ul>
               </SlideUp>

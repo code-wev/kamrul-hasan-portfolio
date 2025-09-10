@@ -1,5 +1,6 @@
 import React from 'react'
 import { RiMapPinLine, RiPhoneLine, RiMailLine } from '@remixicon/react'
+import { FaComputer } from 'react-icons/fa6'
 
 
 const ContactInfo = () => {
@@ -18,10 +19,10 @@ const ContactInfo = () => {
 
                 <div className="single-contact wow fadeInUp" data-wow-delay=".4s">
                     <div className="contact-icon">
-                        <i><RiPhoneLine size={20} /></i>
+                        <i><FaComputer size={20} /></i>
                     </div>
-                    <h2>contact number:</h2>
-                    <p>+1234321321</p>
+                    <h2>Working Hours:</h2>
+                    <p>24/7 All Days</p>
                 </div>
 
 
