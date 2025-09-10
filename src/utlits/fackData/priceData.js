@@ -71,7 +71,7 @@ export const priceData = [
     id: 2,
     plan_name: "Standard",
     info: `5 pages attractive design & Development | Functional`,
-    price: "59",
+    price: "290",
     offers: [
       { id: 1, unable: false, item: "Functional website" },
       { id: 2, unable: false, item: "5 pages" },
@@ -91,7 +91,7 @@ export const priceData = [
     id: 3,
     plan_name: "Premium",
     info: `Interactive 8 Page Design & Development | Functional`,
-    price: "59",
+    price: "490",
     offers: [
       { id: 1, unable: false, item: "Functional website" },
       { id: 2, unable: false, item: "8 pages" },

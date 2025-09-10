@@ -1991,7 +1991,7 @@ ul.extra-skills li i {
     font-size: 16px;
     font-weight: 400;
     color: var(--main-color);
-    content: '/Hour';
+    content: '';
 }
 
 .pricing-item .pricing-details {

@@ -7,7 +7,8 @@ import {
   RiLinkedinFill,
   RiGithubLine,
 } from "@remixicon/react";
-import profile_img from "../../assets/images/about/profile.jpg";
+import profile_img from "../../assets/images/about/profile.png";
+import profile_img2 from "../../assets/images/about/profile2.jpg";
 import SlideUp from "../animations/slideUp";
 import { Link } from "react-scroll";
 const About = () => {
